@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications | Bhoomika M C</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <nav>
+        <div class="logo">Bhoomika<span>MC.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="certification.html" class="active">Certifications</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="section">
+            <div class="section-header" data-aos="fade-up">
+                <span>Achievements</span>
+                <h2>Certifications</h2>
+            </div>
+
+            <div class="cert-grid">
+                <!-- Placeholder Card 1 -->
+                <div class="cert-card" data-aos="zoom-in">
+                    <div style="font-size: 3rem; color: var(--primary); margin-bottom: 1.5rem;">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <h4>Python Programming</h4>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Completed professional certification in Python programming language.</p>
+                    <a href="#" class="btn btn-outline" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">View Certificate</a>
+                </div>
+
+                <!-- Placeholder Card 2 -->
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div style="font-size: 3rem; color: var(--primary); margin-bottom: 1.5rem;">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h4>Database Management</h4>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Certified expertise in SQL and relational database management systems.</p>
+                    <a href="#" class="btn btn-outline" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">View Certificate</a>
+                </div>
+
+                <!-- Placeholder Card 3 -->
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div style="font-size: 3rem; color: var(--primary); margin-bottom: 1.5rem;">
+                        <i data-lucide="file-code"></i>
+                    </div>
+                    <h4>Java Fundamentals</h4>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Foundational certification in Object-Oriented Programming with Java.</p>
+                    <a href="#" class="btn btn-outline" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">View Certificate</a>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 5rem;" data-aos="fade-up">
+                <p style="color: var(--text-muted); font-style: italic;">More certificates coming soon...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2 data-aos="fade-up">Let's Connect</h2>
+            <div class="contact-info">
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="100">
+                    <i data-lucide="mail"></i>
+                    <span>bhoomikamc2@gmail.com</span>
+                </div>
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="200">
+                    <i data-lucide="phone"></i>
+                    <span>+91 7829017937</span>
+                </div>
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="300">
+                    <i data-lucide="map-pin"></i>
+                    <span>Tiptur, Karnataka</span>
+                </div>
+            </div>
+            <p>&copy; 2024 Bhoomika M C. Built with Passion.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        lucide.createIcons();
+        const cursor = document.querySelector('.cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+    </script>
+</body>
+</html>

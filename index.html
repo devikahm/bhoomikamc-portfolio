@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhoomika M C | Professional Portfolio</title>
+    <meta name="description" content="Portfolio of Bhoomika M C - Bachelor of Computer Science student and aspiring tech professional.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <nav>
+        <div class="logo">Bhoomika<span>MC.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="certification.html">Certifications</a></li>
+        </ul>
+        <div class="mobile-menu-btn">
+            <i data-lucide="menu"></i>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                    <span>Available for Opportunities</span>
+                    <h1>Designing <em>Future</em> Through Code.</h1>
+                    <p>I'm a Bachelor of Computer Science student at Tumkur University, passionate about building clean, efficient, and user-centric digital experiences.</p>
+                    <div class="cta-group">
+                        <a href="WhatsApp Image 2026-04-28 at 9.55.07 AM.jpeg" target="_blank" class="btn btn-primary">
+                            <i data-lucide="eye"></i> View Resume
+                        </a>
+                        <a href="WhatsApp Image 2026-04-28 at 9.55.07 AM.jpeg" download="Bhoomika_MC_Resume.jpeg" class="btn btn-outline">
+                            <i data-lucide="download"></i> Download
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="image-wrapper">
+                        <img src="WhatsApp Image 2026-04-28 at 9.55.17 AM.jpeg" alt="Bhoomika M C">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2 data-aos="fade-up">Let's Connect</h2>
+            <div class="contact-info">
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="100">
+                    <i data-lucide="mail"></i>
+                    <span>bhoomikamc2@gmail.com</span>
+                </div>
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="200">
+                    <i data-lucide="phone"></i>
+                    <span>+91 7829017937</span>
+                </div>
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="300">
+                    <i data-lucide="map-pin"></i>
+                    <span>Tiptur, Karnataka</span>
+                </div>
+            </div>
+            <p>&copy; 2024 Bhoomika M C. Built with Passion.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            offset: 120,
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Custom Cursor
+        const cursor = document.querySelector('.cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        // Scroll Effect for Nav
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.padding = '1rem 8%';
+                nav.style.boxShadow = '0 10px 30px rgba(0,0,0,0.05)';
+            } else {
+                nav.style.padding = '1.5rem 8%';
+                nav.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

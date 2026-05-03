@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Bhoomika M C</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <nav>
+        <div class="logo">Bhoomika<span>MC.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="certification.html">Certifications</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="section">
+            <div class="section-header" data-aos="fade-up">
+                <span>My Work</span>
+                <h2>Projects & Experience</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Internship Card -->
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-img">
+                        <i data-lucide="briefcase"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Project Intern</h3>
+                        <p>Worked as a Project Intern at <strong>Aikshetra tech solutions Private limited</strong>. Gained valuable insights into professional software development workflows and project execution.</p>
+                        <div class="project-tags">
+                            <span class="tag">Internship</span>
+                            <span class="tag">Tech Solutions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Project 1 Placeholder -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-img" style="background: var(--primary);">
+                        <i data-lucide="code"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Java Application</h3>
+                        <p>Developed a custom application using Java and Database management systems to streamline data processing and user interaction.</p>
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Project 2 Placeholder -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-img" style="background: var(--accent-dark);">
+                        <i data-lucide="cpu"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Python Automation</h3>
+                        <p>Built a Python script to automate repetitive tasks, improving efficiency and reducing manual errors in data handling.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Automation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2 data-aos="fade-up">Let's Connect</h2>
+            <div class="contact-info">
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="100">
+                    <i data-lucide="mail"></i>
+                    <span>bhoomikamc2@gmail.com</span>
+                </div>
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="200">
+                    <i data-lucide="phone"></i>
+                    <span>+91 7829017937</span>
+                </div>
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="300">
+                    <i data-lucide="map-pin"></i>
+                    <span>Tiptur, Karnataka</span>
+                </div>
+            </div>
+            <p>&copy; 2024 Bhoomika M C. Built with Passion.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        lucide.createIcons();
+        const cursor = document.querySelector('.cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Bhoomika M C</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <nav>
+        <div class="logo">Bhoomika<span>MC.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html" class="active">Education</a></li>
+            <li><a href="certification.html">Certifications</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="section">
+            <div class="section-header" data-aos="fade-up">
+                <span>Academic Journey</span>
+                <h2>Education</h2>
+            </div>
+
+            <div class="timeline">
+                <!-- Item 1 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span>2023 - 2026</span>
+                        <h4>Bachelor of Computer Science</h4>
+                        <p style="color: var(--primary); font-weight: 600;">Tumkur University</p>
+                        <p style="margin-top: 1rem; color: var(--text-muted);">Currently pursuing comprehensive studies in Computer Science, focusing on core programming, data structures, and database management.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span>2023 - 2026</span>
+                        <h4>Government First Grade College</h4>
+                        <p style="color: var(--primary); font-weight: 600;">Tiptur</p>
+                        <p style="margin-top: 1rem; color: var(--text-muted);">Completing undergraduate degree with a focus on practical application of technology and academic excellence.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2 data-aos="fade-up">Let's Connect</h2>
+            <div class="contact-info">
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="100">
+                    <i data-lucide="mail"></i>
+                    <span>bhoomikamc2@gmail.com</span>
+                </div>
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="200">
+                    <i data-lucide="phone"></i>
+                    <span>+91 7829017937</span>
+                </div>
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="300">
+                    <i data-lucide="map-pin"></i>
+                    <span>Tiptur, Karnataka</span>
+                </div>
+            </div>
+            <p>&copy; 2024 Bhoomika M C. Built with Passion.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        lucide.createIcons();
+        const cursor = document.querySelector('.cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+    </script>
+</body>
+</html>

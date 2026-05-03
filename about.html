@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Bhoomika M C</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <nav>
+        <div class="logo">Bhoomika<span>MC.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="certification.html">Certifications</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="section">
+            <div class="section-header" data-aos="fade-up">
+                <span>Who I Am</span>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h3>A Dedicated Computer Science Student.</h3>
+                    <p>I am currently pursuing my Bachelor of Computer Science at Tumkur University. I consider myself a responsible, orderly, and highly motivated individual with a strong foundation in software development and database management.</p>
+                    <p>My journey in tech is driven by a curiosity to solve real-world problems through code. I am eager to apply my skills in Java, Python, and Databases to meaningful projects and gain hands-on professional experience.</p>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-tag">
+                            <i data-lucide="code-2"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i data-lucide="terminal"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i data-lucide="database"></i>
+                            <span>Databases</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-details" data-aos="fade-left">
+                    <div class="skill-card" style="background: var(--white); padding: 2.5rem; border-radius: 20px; box-shadow: var(--shadow);">
+                        <h4 style="margin-bottom: 1.5rem; color: var(--primary);">Languages</h4>
+                        <ul style="list-style: none;">
+                            <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem;">
+                                <span style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></span>
+                                <strong>English</strong>
+                            </li>
+                            <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem;">
+                                <span style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></span>
+                                <strong>Kannada</strong>
+                            </li>
+                        </ul>
+                        
+                        <h4 style="margin: 2rem 0 1.5rem; color: var(--primary);">Interests</h4>
+                        <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+                            <span class="tag">Problem Solving</span>
+                            <span class="tag">Software Development</span>
+                            <span class="tag">Tech Innovation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2 data-aos="fade-up">Let's Connect</h2>
+            <div class="contact-info">
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="100">
+                    <i data-lucide="mail"></i>
+                    <span>bhoomikamc2@gmail.com</span>
+                </div>
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="200">
+                    <i data-lucide="phone"></i>
+                    <span>+91 7829017937</span>
+                </div>
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="300">
+                    <i data-lucide="map-pin"></i>
+                    <span>Tiptur, Karnataka</span>
+                </div>
+            </div>
+            <p>&copy; 2024 Bhoomika M C. Built with Passion.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        lucide.createIcons();
+        const cursor = document.querySelector('.cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+    </script>
+</body>
+</html>
